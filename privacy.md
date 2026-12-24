@@ -4,15 +4,15 @@ title: Want to Play? privacy policy
 
 # Privacy policy
 
-Last updated: December 22, 2026. Developer: Andy Galdi. Contact: archersoftware.apps@gmail.com.
+Last updated: December 23, 2026. Developer: Andy Galdi. Contact: archersoftware.apps@gmail.com.
 
-Want to Play? is a ladder and friendly-match app for tennis players at The Farm. This page says what the app
+Want to Play? is a ladder and friendly-match app for tennis and pickleball players at The Farm. This page says what the app
 keeps and why.
 
 ## What the app collects
 
 - **Account:** your name and email from Apple or Google when you sign in, and an account id.
-- **Profile:** the display name, gender, skill rating (NTRP), and contact method you enter, and when you usually play.
+- **Profile:** the display name, gender, the sports you play and your skill rating in each (NTRP for tennis, a 2.0 to 5.5 level for pickleball), and contact method you enter, and when you usually play.
 - **Play:** ladders you join, matches, scores, challenges, friendly posts and the messages you send about a match.
 - **Notices:** a push token for your phone if you allow notifications, so the app can tell you about your matches.
 

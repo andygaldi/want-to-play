@@ -4,7 +4,7 @@ title: Want to Play? support
 
 # Want to Play? support
 
-Want to Play? is a ladder and friendly-match app for The Farm's tennis players on iPhone and Android.
+Want to Play? is a ladder and friendly-match app for The Farm's tennis and pickleball players on iPhone and Android.
 
 ## Get help
 
@@ -21,6 +21,6 @@ match history entries are deleted, and your Sign in with Apple access is revoked
 
 **Who sees my phone number or email?** Players you share a match with see only the contact method you chose. The club's admins can see every player's phone number and email. Every signed-in player can see the days and times you usually play while **Show me in the friendly player list** is on, and players in a ladder with you can see them even when it is off.
 
-Last updated: December 22, 2026.
+Last updated: December 23, 2026.
 
 [Privacy policy](privacy.html)
